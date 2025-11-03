@@ -1,0 +1,5 @@
+@echo off
+echo Starting Flask app...
+conda activate hcims_env
+python app.py
+pause
